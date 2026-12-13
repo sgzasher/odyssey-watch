@@ -1,26 +1,8 @@
 {
   "consecutive_failures": 0,
-  "last_run": "2026-12-12T20:58:21+00:00",
+  "last_run": "2026-12-13T09:02:07+00:00",
   "seeded": true,
   "showtimes": {
-    "hacienda:2026-12-12+14:00": {
-      "date": "2026-12-12",
-      "status": "available",
-      "theater": "Regal Hacienda Crossings (Dublin)",
-      "theater_key": "hacienda",
-      "time": "2:00p",
-      "title": "The Odyssey (2026)",
-      "url": "https://tickets.fandango.com/transaction/ticketing/mobile/jump.aspx?sdate=2026-12-12%2B14%3A00&from=mov_det_showtimes&source=MobileWeb&mid=241386&tid=aaopk&dfam=webbrowser&showtimehashcode=v2-4b24d5b3fd96b2289edb68be3339a558b4f26cd9b135a68c66e4fbadcd3ba93f"
-    },
-    "hacienda:2026-12-12+21:15": {
-      "date": "2026-12-12",
-      "status": "available",
-      "theater": "Regal Hacienda Crossings (Dublin)",
-      "theater_key": "hacienda",
-      "time": "9:15p",
-      "title": "The Odyssey (2026)",
-      "url": "https://tickets.fandango.com/transaction/ticketing/mobile/jump.aspx?sdate=2026-12-12%2B21%3A15&from=mov_det_showtimes&source=MobileWeb&mid=241386&tid=aaopk&dfam=webbrowser&showtimehashcode=v2-458003f7d1075786333c7fb6354598ae28b9fa620e643775dc58fe552cfe264b"
-    },
     "hacienda:2026-12-13+10:00": {
       "date": "2026-12-13",
       "status": "available",
@@ -74,15 +56,6 @@
       "time": "1:40p",
       "title": "The Odyssey (2026)",
       "url": "https://tickets.fandango.com/transaction/ticketing/mobile/jump.aspx?sdate=2026-12-16%2B13%3A40&from=mov_det_showtimes&source=MobileWeb&mid=241386&tid=aaopk&dfam=webbrowser&showtimehashcode=v2-8fcad48613917088076536cff5a238fba9e4102315c507ba350e900b6625c3da"
-    },
-    "metreon:2026-12-12+14:00": {
-      "date": "2026-12-12",
-      "status": "available",
-      "theater": "AMC Metreon 16 (SF)",
-      "theater_key": "metreon",
-      "time": "2:00p",
-      "title": "The Odyssey (2026)",
-      "url": "https://tickets.fandango.com/transaction/ticketing/mobile/jump.aspx?sdate=2026-12-12%2B14%3A00&from=mov_det_showtimes&source=MobileWeb&mid=241386&tid=aanem&dfam=webbrowser&showtimehashcode=v2-5660c8a50aa94d4ae8d736d3fa251610d225ca49cd43cc0689c1e07ca9329082"
     },
     "metreon:2026-12-13+10:00": {
       "date": "2026-12-13",
